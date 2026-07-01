@@ -32,6 +32,19 @@ information. Some features this library includes:
 **[testing](https://likle.github.io/cargs/build.html)** instructions are
 available in the documentation (it's very easy).
 
+### Building for macos
+
+Remove or rename the `build/` directory (if it exists), then create a new
+`build/` directory and `cd` into it. Then run:
+```shell
+cmake ..
+make # <target, e.g: all>
+sudo make install/local # Updates /usr/local libraries/includes.
+```
+
+Verify build/installation by running `./cargtest <category> <test>` or
+`make test`.
+
 ## Docs
 
 All the documentation is available in the
